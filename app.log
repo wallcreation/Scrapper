@@ -1,0 +1,60 @@
+2025-09-19 18:35:34,191 [INFO] Démarrage de la tâche pour le type de citation: funny
+2025-09-19 18:35:34,194 [INFO] Tâche démarrée avec l'ID: 0bc8257d-ecaf-4c98-b7de-ce6979f05725
+2025-09-19 18:35:34,524 [INFO] Connexion WebSocket acceptée pour la tâche 0bc8257d-ecaf-4c98-b7de-ce6979f05725
+2025-09-19 18:35:44,245 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/storage/v1/object/images/grouchomarx1.jpg "HTTP/2 200 OK"
+2025-09-19 18:35:44,264 [INFO] Image uploadée
+2025-09-19 18:35:44,861 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 201 Created"
+2025-09-19 18:35:44,869 [INFO] Citation insérée
+2025-09-19 18:35:45,307 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:35:45,315 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:35:45,770 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:35:45,781 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:35:46,241 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:35:46,246 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:35:46,649 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:35:46,672 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:35:47,062 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:35:47,064 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:35:47,511 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:35:47,516 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:35:48,043 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:35:48,055 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:35:48,709 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:35:48,733 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:35:49,424 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:35:49,426 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:35:50,006 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:35:50,012 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:35:50,433 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:35:50,444 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:35:50,818 [INFO] Tâche arrêtée avec l'ID: 0bc8257d-ecaf-4c98-b7de-ce6979f05725
+2025-09-19 18:35:51,519 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/storage/v1/object/images/henrykissinger1.jpg "HTTP/2 200 OK"
+2025-09-19 18:35:51,555 [INFO] Image uploadée
+2025-09-19 18:35:52,073 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 201 Created"
+2025-09-19 18:35:52,080 [INFO] Citation insérée
+2025-09-19 18:35:52,081 [ERROR] Erreur lors de la réception d'un message: 
+2025-09-19 18:37:13,554 [INFO] Démarrage de la tâche pour le type de citation: funny
+2025-09-19 18:37:13,556 [INFO] Tâche démarrée avec l'ID: a10c460a-de0e-46e7-a536-0aa2bff0915f
+2025-09-19 18:37:13,883 [INFO] Connexion WebSocket acceptée pour la tâche a10c460a-de0e-46e7-a536-0aa2bff0915f
+2025-09-19 18:37:19,631 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/storage/v1/object/images/grouchomarx1.jpg "HTTP/2 400 Bad Request"
+2025-09-19 18:37:19,633 [INFO] Image déjà uploadée
+2025-09-19 18:37:20,022 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:37:20,031 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:37:20,418 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:37:20,421 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:37:20,802 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:37:20,804 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:37:21,191 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:37:21,195 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:37:21,726 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:37:21,765 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:37:22,322 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:37:22,332 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:37:22,721 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:37:22,723 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:37:23,122 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:37:23,126 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:37:23,206 [INFO] Tâche arrêtée avec l'ID: a10c460a-de0e-46e7-a536-0aa2bff0915f
+2025-09-19 18:37:23,539 [INFO] HTTP Request: POST https://yserucftxoixilmnjyqs.supabase.co/rest/v1/Quotes "HTTP/2 409 Conflict"
+2025-09-19 18:37:23,541 [ERROR] Erreur lors de l'insertion : {'message': 'duplicate key value violates unique constraint "Quotes_content_key"', 'code': '23505', 'hint': None, 'details': None}
+2025-09-19 18:37:23,545 [ERROR] Erreur lors de la réception d'un message: 

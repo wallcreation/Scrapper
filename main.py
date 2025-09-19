@@ -1,5 +1,11 @@
+import uvicorn
+from app.app import app
+
 def main():
-    print("Hello from scrapper!")
+    """
+    Run the FastAPI application using Uvicorn without auto-reload.
+    """
+    uvicorn.run(app, host="0.0.0.0", port=8000, reload=False)
 
 
 if __name__ == "__main__":
